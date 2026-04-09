@@ -15,3 +15,4 @@ def text_to_voice(text):
 sign_input = input("Enter Sign: ")
 text = convert_sign_to_text(sign_input)
 text_to_voice(text)
+print("Feature added")
